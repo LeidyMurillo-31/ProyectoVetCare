@@ -1,0 +1,2 @@
+Perro123	Sammy	Perro	Labrador	7	35.0	Hembra	1088039014
+M3	Tom	Gato	Mastizo	9	6.0	Macho	1088039014
